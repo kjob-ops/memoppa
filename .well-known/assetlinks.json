@@ -1,0 +1,11 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "app.memoppa.twa",
+    "sha256_cert_fingerprints": [
+      "DC:F1:A4:D4:51:B2:00:94:EE:F1:69:0F:83:E7:64:8E:2D:39:EB:09:EC:D7:C0:23:3D:22:32:47:1E:43:A4:A4",
+      "28:4C:ED:9F:4A:1F:A2:B0:21:E9:4A:63:0F:11:A9:AD:C6:CC:23:F6:E2:E0:95:26:0A:B3:EC:70:A5:D3:9F:52"
+    ]
+  }
+}]
